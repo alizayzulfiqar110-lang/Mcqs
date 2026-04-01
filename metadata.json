@@ -1,0 +1,5 @@
+{
+  "name": "IT Competency Quiz Master",
+  "description": "A comprehensive MCQ generator and practice platform covering 10 core IT domains including Networks, Programming, AI, and Databases.",
+  "requestFramePermissions": []
+}
